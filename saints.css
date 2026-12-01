@@ -169,6 +169,7 @@ nav a.active::after {
 .hero {
   position: relative;
   min-height: 85vh;
+  min-height: 85dvh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1053,6 +1054,7 @@ nav a.active::after {
   /* Hero Section */
   .hero {
     min-height: 78vh;
+    min-height: 78dvh;
     padding: 110px 16px 64px;
   }
 
