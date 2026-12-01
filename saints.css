@@ -1020,8 +1020,28 @@ nav a.active::after {
 /* Mobile & Small Tablet (<= 768px) */
 @media (max-width: 768px) {
   /* Header & Mobile Menu */
+  header {
+    justify-content: space-between;
+  }
+
   .menu-toggle {
-    display: block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+    padding: 4px 0 4px 8px;
+    min-width: 40px;
+    min-height: 40px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    line-height: 1;
+  }
+
+  .menu-toggle:hover,
+  .menu-toggle:focus-visible {
+    color: var(--primary);
+    background-color: #f3ebfa;
   }
 
   nav ul {
